@@ -4,15 +4,20 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Incremental Concept</title>
-        <script src="script.js" ></script>
-        <script src="break_eternity.js"></script>
+        <script src="break_eternity.js" defer></script>
+        <script src="script.js" defer ></script>
     </head>
     <body>
-        <button id="rank" onclick="rankUp()">
-            <div>
-                <p>Rank Up!</p>
-                <p id="rank-benefit">Placeholder</p>
-                <p id="rank-cost">Placeholder</p>
-            </div>
-        </button>
+        <div>
+            <p>Rank <strong id="rank-value" style="font-size: 1.2em;">Placeholder</strong></p>
+            <button id="rank" onclick="rankUp()">
+                <div>
+                    <p>Rank Up!</p>
+                    <p id="rank-benefit">Placeholder</p>
+                    <p id="rank-cost">Placeholder</p>
+                </div>
+            </button>
+        </div>
         <p>Points: <span id="point-count">Placeholder</span></p>
+        <p>Points per second: <span id="point-gain">Placeholder</span></p>
+</html>
