@@ -11,13 +11,24 @@
         <div>
             <p>Rank <strong id="rank-value" style="font-size: 1.2em;">Placeholder</strong></p>
             <button id="rank" onclick="rankUp()">
-                <div>
-                    <p>Rank Up!</p>
-                    <p id="rank-benefit">Placeholder</p>
-                    <p id="rank-cost">Placeholder</p>
-                </div>
+                    <p style="display: inline;">Reset Points and Point Upgrades to Rank Up.</p>
+                    <p style="display: inline;">At Rank <span id="rank-benefit-number">Placeholder</span>, <span id="rank-benefit-effect">Placeholder</span>.</p>
+                    <p style="display: inline;">Req: <span id="rank-cost">Placeholder</span> Points</p>
+            </button>
+        </div>
+        <div>
+            <p>Tier <strong id="tier-value" style="font-size: 1.2em;">Placeholder</strong></p>
+            <button id="tier" onclick="tierUp()">
+                <p style="display:inline">Reset Rank to Tier Up.</p>
+                <p style="display: inline">At Tier <span id="tier-benefit-number">Placeholder</span>, <span id="tier-benefit-effect">Placeholder</span>.</p>
+                <p style="display: inline">Req: Rank <span id="tier-cost">Placeholder</span></p>
             </button>
         </div>
         <p>Points: <span id="point-count">Placeholder</span></p>
         <p>Points per second: <span id="point-gain">Placeholder</span></p>
+        <div  id="point-upgrades" hidden="true">Point Upgrades</div>
+            <button  id="point-increaser" hidden="true"  onclick="buyUpgrade('pointIncreaser')">Point Increaser - Increase Point gain by <span id="point-increaser-power">Placeholder</span>. - Cost: <span id="point-increaser-cost">Placeholder</span></button>
+            <button id="point-multiplier" hidden="true" onclick="buyUpgrade('pointMultiplier')">Point Multiplier - Increase Point Increaser Power by <span id="point-multiplier-power">Placeholder</span>. - Cost: <span id="point-multiplier-cost">Placeholder</span></button>
+            <button  id="point-booster" hidden="true" onclick="buyUpgrade('pointBooster')">Point Booster - Increase Point Multiplier Power by <span id="point-booster-power">Placeholder</span>. - Cost: <span id="point-booster-cost">Placeholder</span></button>
+    </body>
 </html>
